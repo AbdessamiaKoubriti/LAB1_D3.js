@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Earthquake Map - Advanced</title>
+
+    <script src="https://d3js.org/d3.v6.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"
+    />
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="css/lab1.css" />
+  </head>
+  <body>
+    <div id="controls">
+      <h3>Map Filters</h3>
+
+      <div class="control-group">
+        <label for="magInput"
+          >Min Magnitude: <span id="magValue">0</span></label
+        >
+        <input
+          type="range"
+          id="magInput"
+          min="0"
+          max="10"
+          step="0.1"
+          value="0"
+        />
+      </div>
+
+      <div class="control-group">
+        <label for="timeSlider"
+          >Date: <span id="timeValue">Past Month</span></label
+        >
+        <input type="range" id="timeSlider" value="0" style="width: 100%" />
+      </div>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="js/lab1.js"></script>
+  </body>
+</html>
